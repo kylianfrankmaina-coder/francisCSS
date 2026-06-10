@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- embedded css goes here -->
+     <style>
+        body{
+            background-image: url("images/download.jpeg");
+            background-repeat: no-repeat;
+            background-size: cover;
+        }
+        /* id selectors */
+        #para1{
+            background-color: aqua;
+            height: 100px;
+            color: blue;
+        }
+        #para2{
+            background-color: aqua;
+            height:100px;
+            color: red;
+        }
+        #para3{
+            background-color: aqua;
+            height: 100px;
+            color: yellow;
+        }
+        /* class selectors */
+        .p1{
+            background-color: darkorchid;
+            color: white;
+            height: 50px;
+        }
+        /* divisions */
+        #d1{
+            background-color: blueviolet;
+            color: aliceblue;
+            height: 50px;
+        }
+        #d2{
+            background-color: brown;
+            color: black;
+            height: 50px;
+        }
+     </style>
+</head>
+<body>
+    <title>lesson3</title>
+    <h2>CSS IDS vs Classes</h2>
+    <p id="para1">css ids are sed to uniquely identify a single HTML element on webpage.An ID must be unique,meaning it should  not be assigned to more than one element.IDs are mainly used when a specific needs a unique style or specialfunctionality</p>
+
+    <p id="para2">Because ids are unique, thet are commonly used for elements such as headers, main containers or sections that appear only once on a page.IDs can also be targeted easily using javaScript, making them useful for dynamic web applications.</p>
+
+    <P id="para3">In CSS IDs have a higher priority compared to classes.This means that styles applied using an ID will override class styles if there is a conflict.Due to this specificity,IDs should be used carefully</P>
+
+    <h2>Welcome</h2>
+    <P class="p1">CSS classes are used to apply the same styles to multiple HTML elements.Unlike IDs classes can be reused many times within the same page.This makes classes ideal for styling groups of elements consistently.</P>
+
+    <P class="p1">For example,if several paragraphs need the same font size,color or spacing a single class can be applied to all of them.This reduces code repetition and makes the stylesheet easier to manage and update.</P>
+
+    <p class="p1">Classes are also useful when designing responsive layouts and reusable components.They allow developers to maintain clean and organized CSS while keeping the HTML structure flexible.</p>
+    <!-- dividions -->
+     <div id="d1">
+        Been a talented football player I have always wantedto play in the premier laegue in the united kingdom.
+     </div>
+
+     <div id="d2">
+        the long waited world world cup would be played in the next 7 days in the US with top players trainin their best.  
+     </div>
+</body>
+</html>
